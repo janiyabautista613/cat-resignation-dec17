@@ -1,8 +1,8 @@
 # The Cat's One-Line Resignation Letter
 
-![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)
-![rank](https://make.fun/badge/janiyabautista613/cat-resignation-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/cat-resignation-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/janiyabautista613/cat-resignation-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/janiyabautista613/cat-resignation-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 A make.fun bounty entry: a program that writes one line, at most 25 words,
 in which a house cat formally resigns from its job of living with its human.
